@@ -11,7 +11,9 @@ export type CodeEditorTheme =
 	| "github-dark"
 	| "github-light"
 	| "dracula"
-	| "nord";
+	| "nord"
+	| "catppuccin-latte"
+	| "catppuccin-mocha";
 
 export const DEFAULT_SETTINGS: CodeEditorSettings = {
 	enabled: true,

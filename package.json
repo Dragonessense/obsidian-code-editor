@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-code-editor",
-	"version": "1.1.8",
+	"version": "1.1.8a",
 	"description": "Edit non-markdown text files directly in Obsidian with syntax highlighting.",
 	"main": "main.js",
 	"type": "module",
@@ -39,5 +39,8 @@
 		"picomatch": "^4.0.4",
 		"brace-expansion": "^2.0.3",
 		"yaml": "^2.6.0"
+	},
+	"allowScripts": {
+		"esbuild": true
 	}
 }

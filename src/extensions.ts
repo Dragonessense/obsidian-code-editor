@@ -5,7 +5,7 @@ const OBSIDIAN_EXTENSIONS = new Set(["md", "canvas", "pdf", "svg"]);
 export const TEXT_EXTENSIONS = [
 	// Code
 	"js", "ts", "jsx", "tsx", "py", "rb", "go", "rs", "java", "c", "cpp", "h",
-	"cs", "php", "swift", "kt", "scala", "lua", "pl", "r", "m", "mm",
+	"cs", "php", "swift", "kt", "scala", "lua", "pl", "r", "m", "mm", "nss",
 	// Config/Data
 	"json", "yaml", "yml", "toml", "xml", "ini", "env", "conf",
 	// Web
@@ -38,6 +38,7 @@ export function getLanguageFromExtension(ext: string): string {
 		mm: "objectivec",
 		m: "objectivec",
 		kt: "kotlin",
+		nss: 'NileSoftShell',
 	};
 	return langMap[ext.toLowerCase()] || ext.toLowerCase();
 }

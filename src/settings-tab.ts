@@ -45,6 +45,8 @@ export class CodeEditorSettingTab extends PluginSettingTab {
 					.addOption("github-light", "GitHub light")
 					.addOption("dracula", "Dracula")
 					.addOption("nord", "Nord")
+					.addOption('catppuccin-mocha', 'Catppuccin Mocha')
+		            .addOption('catppuccin-latte', 'Catppuccin Latte')
 					.setValue(settings.theme)
 					.onChange(async (value) => {
 						settings.theme = value as CodeEditorTheme;

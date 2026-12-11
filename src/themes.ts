@@ -92,6 +92,36 @@ const THEME_COLORS: Record<CodeEditorTheme, ThemeColors> = {
 		className: "#8fbcbb",
 		params: "#d8dee9",
 	},
+	"catppuccin-mocha": {
+		background: "#1e1e2e",   // --ctp-base
+		foreground: "#cdd6f4",   // --ctp-text
+		keyword: "#cba6f7",      // --ctp-mauve
+		string: "#a6e3a1",       // --ctp-green
+		comment: "#6c7086",      // --ctp-overlay
+		function: "#89b4fa",     // --ctp-blue
+		variable: "#cdd6f4",     // --ctp-text
+		type: "#f9e2af",         // --ctp-yellow
+		number: "#fab387",       // --ctp-peach
+		operator: "#74c7ec",     // --ctp-sapphire
+		attribute: "#b4befe",    // --ctp-lavender
+		className: "#f9e2af",    // --ctp-yellow
+		params: "#f5c2e7",       // --ctp-pink
+	},
+	"catppuccin-latte": {
+		background: "#f6f5fa",   // --ctp-base
+		foreground: "#1e1e2e",   // --ctp-text
+		keyword: "#8839ef",      // --ctp-mauve
+		string: "#40a02b",       // --ctp-green
+		comment: "#6c6f85",      // --ctp-overlay
+		function: "#1e66f5",     // --ctp-blue
+		variable: "#1e1e2e",     // --ctp-text
+		type: "#df8e1d",         // --ctp-yellow
+		number: "#fe640b",       // --ctp-peach
+		operator: "#209fb5",     // --ctp-sapphire
+		attribute: "#7287fd",    // --ctp-lavender
+		className: "#df8e1d",    // --ctp-yellow
+		params: "#ea76cb",       // --ctp-pink
+	},
 };
 
 export function getThemeColors(theme: CodeEditorTheme): ThemeColors {

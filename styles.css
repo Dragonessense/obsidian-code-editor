@@ -120,3 +120,9 @@
 .ce-attribution a {
 	color: var(--text-accent);
 }
+
+/* Fallback rule styles so no default style overrides it */
+.ce-editor-view .cm-editor.cm-focused .cm-selectionLayer .cm-selectionBackground,
+.ce-editor-view .cm-editor .cm-selectionLayer .cm-selectionBackground {
+	background-color: var(--text-selection, rgba(180, 190, 254, 0.25)) !important;
+}

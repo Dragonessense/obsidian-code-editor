@@ -1,6 +1,25 @@
 import hljs from "highlight.js";
 import type { HighlightToken } from "./types";
 
+// Register NWScript grammar based on C
+hljs.registerLanguage('nwscript', (hljsInstance) => {
+	const cLang = hljsInstance.getLanguage('c');
+
+	return {
+		...cLang,
+		name: 'NileSoftShell',
+		aliases: ['nss'],
+		contains: cLang?.contains ?? [],
+		keywords: {
+			keyword:
+				'break case const continue default do else for if return switch while include',
+			type:
+				'void int float string object vector location effect event talent itemproperty action command struct cassowary sqlquery json',
+			literal:
+				'TRUE FALSE OBJECT_SELF OBJECT_INVALID LOCATION_INVALID EFFECT_TYPE_INVALIDEFFECT ITEM_PROPERTY_INVALID TALENT_INVALID',
+		},
+	};
+});
 export function highlightCode(
 	code: string,
 	language: string | undefined,
