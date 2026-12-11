@@ -11,7 +11,7 @@ Edit non-markdown text files (code, config, data files) directly in Obsidian wit
 ## Features
 
 - Edit 50+ file types directly in Obsidian (JS, TS, Python, Go, Rust, JSON, YAML, HTML, CSS, SQL, and more)
-- Syntax highlighting with 5 built-in color themes (Monokai Pro, GitHub Dark, GitHub Light, Dracula, Nord)
+- Syntax highlighting with 7 built-in color themes (Monokai Pro, GitHub Dark, GitHub Light, Dracula, Nord, Catppuccin Mocha, Catppuccin Latte)
 - Line numbers with active line highlighting
 - Word wrap toggle
 - Bracket matching
