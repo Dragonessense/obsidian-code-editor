@@ -1,8 +1,8 @@
 import hljs from "highlight.js";
 import type { HighlightToken } from "./types";
 
-// Register NWScript grammar based on C
-hljs.registerLanguage('nwscript', (hljsInstance) => {
+// Register Nilesoft shell grammar based on C
+hljs.registerLanguage('nilesoftshell', (hljsInstance) => {
 	const cLang = hljsInstance.getLanguage('c');
 
 	return {
